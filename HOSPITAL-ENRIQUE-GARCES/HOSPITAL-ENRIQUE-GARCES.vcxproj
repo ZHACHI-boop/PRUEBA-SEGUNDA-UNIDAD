@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{E0B21E9E-DFCF-1335-08B8-E9C5C7EDCD21}</ProjectGuid>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <Keyword>ManagedCProj</Keyword>
+    <RootNamespace>HOSPITALENRIQUEGARCES</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AdminController.cpp" />
+    <ClCompile Include="BoticaController.cpp" />
+    <ClCompile Include="EnfermeroController.cpp" />
+    <ClCompile Include="FrmAdminBloquear.cpp" />
+    <ClCompile Include="FrmAdminConsultar.cpp" />
+    <ClCompile Include="FrmAdminCrear.cpp" />
+    <ClCompile Include="FrmBoticaInventario.cpp" />
+    <ClCompile Include="FrmBoticaReporte.cpp" />
+    <ClCompile Include="FrmBoticaVenta.cpp" />
+    <ClCompile Include="FrmEnfermeroFichas.cpp" />
+    <ClCompile Include="FrmEnfermeroSignos.cpp" />
+    <ClCompile Include="FrmLogin.cpp" />
+    <ClCompile Include="FrmMainContenedor.cpp" />
+    <ClCompile Include="FrmMedicamentos.cpp" />
+    <ClCompile Include="FrmMedicoHistorial.cpp" />
+    <ClCompile Include="FrmMedicoPacientes.cpp" />
+    <ClCompile Include="FrmMedicoReceta.cpp" />
+    <ClCompile Include="FrmMenuAdmin.cpp" />
+    <ClCompile Include="FrmMenuBotica.cpp" />
+    <ClCompile Include="FrmMenuEnfermero.cpp" />
+    <ClCompile Include="FrmMenuMedico.cpp" />
+    <ClCompile Include="FrmMenuPaciente.cpp" />
+    <ClCompile Include="FrmPacienteDatos.cpp" />
+    <ClCompile Include="FrmPacienteHistoria.cpp" />
+    <ClCompile Include="FrmPacienteInfoHospital.cpp" />
+    <ClCompile Include="FrmPresentacion.cpp" />
+    <ClCompile Include="FrmUsuarios.cpp" />
+    <ClCompile Include="HistorialClinico.cpp" />
+    <ClCompile Include="LoginController.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Medicamento.cpp" />
+    <ClCompile Include="MedicamentoController.cpp" />
+    <ClCompile Include="Medicina.cpp" />
+    <ClCompile Include="MedicoController.cpp" />
+    <ClCompile Include="PacienteController.cpp" />
+    <ClCompile Include="Receta.cpp" />
+    <ClCompile Include="Triaje.cpp" />
+    <ClCompile Include="Usuario.cpp" />
+    <ClCompile Include="Validador.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AdminController.h" />
+    <ClInclude Include="BoticaController.h" />
+    <ClInclude Include="EnfermeroController.h" />
+    <ClInclude Include="FrmAdminBloquear.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmAdminConsultar.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmAdminCrear.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmBoticaInventario.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmBoticaReporte.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmBoticaVenta.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmEnfermeroFichas.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmEnfermeroSignos.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmLogin.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMainContenedor.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMedicamentos.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMedicoHistorial.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMedicoPacientes.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMedicoReceta.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMenuAdmin.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMenuBotica.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMenuEnfermero.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMenuMedico.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmMenuPaciente.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmPacienteDatos.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmPacienteHistoria.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmPresentacion.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FrmUsuarios.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="HistorialClinico.h" />
+    <ClInclude Include="LoginController.h" />
+    <ClInclude Include="Medicamento.h" />
+    <ClInclude Include="MedicamentoController.h" />
+    <ClInclude Include="Medicina.h" />
+    <ClInclude Include="MedicoController.h" />
+    <ClInclude Include="PacienteController.h" />
+    <ClInclude Include="Receta.h" />
+    <ClInclude Include="Triaje.h" />
+    <ClInclude Include="Usuario.h" />
+    <ClInclude Include="Validador.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="FrmAdminBloquear.resx">
+      <DependentUpon>FrmAdminBloquear.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAdminConsultar.resx">
+      <DependentUpon>FrmAdminConsultar.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAdminCrear.resx">
+      <DependentUpon>FrmAdminCrear.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmBoticaInventario.resx">
+      <DependentUpon>FrmBoticaInventario.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmBoticaReporte.resx">
+      <DependentUpon>FrmBoticaReporte.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmBoticaVenta.resx">
+      <DependentUpon>FrmBoticaVenta.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmEnfermeroFichas.resx">
+      <DependentUpon>FrmEnfermeroFichas.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmEnfermeroSignos.resx">
+      <DependentUpon>FrmEnfermeroSignos.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLogin.resx">
+      <DependentUpon>FrmLogin.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMainContenedor.resx">
+      <DependentUpon>FrmMainContenedor.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMedicamentos.resx">
+      <DependentUpon>FrmMedicamentos.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMedicoHistorial.resx">
+      <DependentUpon>FrmMedicoHistorial.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMedicoPacientes.resx">
+      <DependentUpon>FrmMedicoPacientes.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMedicoReceta.resx">
+      <DependentUpon>FrmMedicoReceta.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMenuAdmin.resx">
+      <DependentUpon>FrmMenuAdmin.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMenuBotica.resx">
+      <DependentUpon>FrmMenuBotica.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMenuEnfermero.resx">
+      <DependentUpon>FrmMenuEnfermero.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMenuMedico.resx">
+      <DependentUpon>FrmMenuMedico.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMenuPaciente.resx">
+      <DependentUpon>FrmMenuPaciente.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPacienteDatos.resx">
+      <DependentUpon>FrmPacienteDatos.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPacienteHistoria.resx">
+      <DependentUpon>FrmPacienteHistoria.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPresentacion.resx">
+      <DependentUpon>FrmPresentacion.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmUsuarios.resx">
+      <DependentUpon>FrmUsuarios.h</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

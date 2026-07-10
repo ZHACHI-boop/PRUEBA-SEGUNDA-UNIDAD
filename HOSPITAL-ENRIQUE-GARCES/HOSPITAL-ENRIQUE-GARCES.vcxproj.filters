@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Archivos de recursos">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Models">
+      <UniqueIdentifier>{43af61c6-6186-47f1-ab3e-49c75705411f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Controllers">
+      <UniqueIdentifier>{fffa8973-cb77-457e-9213-0a209d8b90c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Views">
+      <UniqueIdentifier>{ccb3213e-630b-4f9b-a74f-b41f08c1d932}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\Models">
+      <UniqueIdentifier>{1feecaab-e066-4689-b663-e80a92b5b948}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\Controllers">
+      <UniqueIdentifier>{5a625114-4188-4fc1-8198-3d394f6746c6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\Views">
+      <UniqueIdentifier>{35b21e89-b4b5-4ed1-a4c5-230ada6596b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Views\MenusPrincipales">
+      <UniqueIdentifier>{3b486641-e737-4c72-9d7c-981c69819bc5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\Views\MenusPrincipales">
+      <UniqueIdentifier>{01a4fff5-4989-4e87-b562-39db8a526393}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Views\VentanasItems">
+      <UniqueIdentifier>{876a68c2-f8f9-46a8-a0b0-584ab2527b07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\Views\VentanasItems">
+      <UniqueIdentifier>{850ff5b2-dd56-40d9-afdd-02e43750b105}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="Usuario.cpp">
+      <Filter>Archivos de origen\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="Medicina.cpp">
+      <Filter>Archivos de origen\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="Receta.cpp">
+      <Filter>Archivos de origen\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="HistorialClinico.cpp">
+      <Filter>Archivos de origen\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="LoginController.cpp">
+      <Filter>Archivos de origen\Controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="AdminController.cpp">
+      <Filter>Archivos de origen\Controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="MedicoController.cpp">
+      <Filter>Archivos de origen\Controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="EnfermeroController.cpp">
+      <Filter>Archivos de origen\Controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="PacienteController.cpp">
+      <Filter>Archivos de origen\Controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="BoticaController.cpp">
+      <Filter>Archivos de origen\Controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="Validador.cpp">
+      <Filter>Archivos de origen\Controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMenuAdmin.cpp">
+      <Filter>Archivos de origen\Views\MenusPrincipales</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMenuMedico.cpp">
+      <Filter>Archivos de origen\Views\MenusPrincipales</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMenuEnfermero.cpp">
+      <Filter>Archivos de origen\Views\MenusPrincipales</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMenuPaciente.cpp">
+      <Filter>Archivos de origen\Views\MenusPrincipales</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMenuBotica.cpp">
+      <Filter>Archivos de origen\Views\MenusPrincipales</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMainContenedor.cpp">
+      <Filter>Archivos de origen\Views</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmPresentacion.cpp">
+      <Filter>Archivos de origen\Views</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmLogin.cpp">
+      <Filter>Archivos de origen\Views</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmAdminCrear.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmAdminConsultar.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmAdminBloquear.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMedicoReceta.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMedicoPacientes.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMedicoHistorial.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmEnfermeroSignos.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmEnfermeroFichas.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmPacienteHistoria.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmPacienteDatos.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmPacienteInfoHospital.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmBoticaInventario.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmBoticaVenta.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmBoticaReporte.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="Triaje.cpp">
+      <Filter>Archivos de origen\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmUsuarios.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+    <ClCompile Include="Medicamento.cpp">
+      <Filter>Archivos de origen\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="MedicamentoController.cpp">
+      <Filter>Archivos de origen\Controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmMedicamentos.cpp">
+      <Filter>Archivos de origen\Views\VentanasItems</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Usuario.h">
+      <Filter>Archivos de encabezado\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Medicina.h">
+      <Filter>Archivos de encabezado\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Receta.h">
+      <Filter>Archivos de encabezado\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="HistorialClinico.h">
+      <Filter>Archivos de encabezado\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="LoginController.h">
+      <Filter>Archivos de encabezado\Controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="AdminController.h">
+      <Filter>Archivos de encabezado\Controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="MedicoController.h">
+      <Filter>Archivos de encabezado\Controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="EnfermeroController.h">
+      <Filter>Archivos de encabezado\Controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="PacienteController.h">
+      <Filter>Archivos de encabezado\Controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="BoticaController.h">
+      <Filter>Archivos de encabezado\Controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="Validador.h">
+      <Filter>Archivos de encabezado\Controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMainContenedor.h">
+      <Filter>Archivos de encabezado\Views</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMenuAdmin.h">
+      <Filter>Archivos de encabezado\Views\MenusPrincipales</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMenuMedico.h">
+      <Filter>Archivos de encabezado\Views\MenusPrincipales</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMenuEnfermero.h">
+      <Filter>Archivos de encabezado\Views\MenusPrincipales</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMenuPaciente.h">
+      <Filter>Archivos de encabezado\Views\MenusPrincipales</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMenuBotica.h">
+      <Filter>Archivos de encabezado\Views\MenusPrincipales</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmPresentacion.h">
+      <Filter>Archivos de encabezado\Views</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmLogin.h">
+      <Filter>Archivos de encabezado\Views</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmAdminCrear.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmAdminConsultar.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmAdminBloquear.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMedicoReceta.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMedicoPacientes.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMedicoHistorial.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmEnfermeroSignos.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmEnfermeroFichas.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmPacienteHistoria.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmPacienteDatos.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmBoticaInventario.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmBoticaVenta.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmBoticaReporte.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="Triaje.h">
+      <Filter>Archivos de encabezado\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmUsuarios.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmMedicamentos.h">
+      <Filter>Archivos de encabezado\Views\VentanasItems</Filter>
+    </ClInclude>
+    <ClInclude Include="Medicamento.h">
+      <Filter>Archivos de encabezado\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="MedicamentoController.h">
+      <Filter>Archivos de encabezado\Controllers</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

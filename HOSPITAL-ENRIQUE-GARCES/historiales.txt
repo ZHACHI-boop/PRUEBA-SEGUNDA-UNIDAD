@@ -1,0 +1,3 @@
+1754026118;Ninguno registrado.;Gripe;Presenta flema en los conductos respiatorios y una leve fiebre.
+1754026217;alcohol.;indigestion;presenta mareo bomito y diarrea
+1754026217;indigestion;Fiebre;tiene mucha fiebre

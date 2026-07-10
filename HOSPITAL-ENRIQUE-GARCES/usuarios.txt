@@ -1,0 +1,6 @@
+1754026217;Luis Angel;Nieto Chagmana;1234;Paciente;Activo
+1754026118;Dylan Ariel;Nieto Mafla;1234;Paciente;Activo
+1754026120;Maria Lourdes;Jimenez Chango;4321;Enfermero;Activo
+1754026217;Luis Angel;Nieto Chagmana;1234;Paciente;Activo
+1754026217;Luis;Nieto;1234;Enfermero;Activo
+170000000001;Juan Luis;Perez Paredes;1234;Médico;Activo
